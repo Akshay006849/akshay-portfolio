@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>Akshay Kumar D — Kannada Content Creator</title>
+<meta name="description" content="Portfolio of Akshay Kumar D — Kannada scripts, ad concepts, reels and social media. Freelancer who delivered scripts for 10+ clients."/>
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Kannada:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --surface2:#e8eef2; --ink:#0d1f2d; --muted:#4d6373;
+  --line:#d7e1e8; --amber:#f2a81d; --amber-deep:#a86200; --coral:#e64a24; --teal:#0d6e6a;
+  --shadow:0 16px 40px rgba(13,31,45,.10); --radius:22px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#08131c;--surface:#10222f;--surface2:#17303f;--ink:#eef6fa;--muted:#a9c0cf;--line:#234052;--amber-deep:#ffc65c;--shadow:0 16px 40px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.kn{font-family:"Noto Sans Kannada",Manrope,sans-serif}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;color:#f6fafc;
+  background:
+    radial-gradient(700px 420px at 90% -10%,rgba(242,168,29,.32),transparent 62%),
+    linear-gradient(150deg,#0a1e2e 0%,#0d2c40 60%,#0a3a3f 100%)}
+.hero:before{content:"ಕನ್ನಡ";position:absolute;right:-20px;top:-70px;font-family:"Noto Sans Kannada",sans-serif;font-weight:800;font-size:clamp(170px,32vw,340px);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.09);pointer-events:none}
+.hero-inner{position:relative;z-index:1;padding-top:64px;padding-bottom:104px;max-width:820px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.07);border-radius:999px;padding:8px 15px;font-size:13.5px;font-weight:800;color:#dcebf4}
+.eyebrow i{width:9px;height:9px;border-radius:50%;background:#43d17c}
+h1{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(52px,9vw,96px);line-height:.96;letter-spacing:-.025em;margin:24px 0 18px}
+h1 .amber{color:var(--amber)}
+.role{font-size:clamp(21px,3vw,29px);font-weight:800;line-height:1.3;margin:0 0 16px}
+.role .kn{color:#ffc65c}
+.lede{color:#c3d6e2;font-size:18.5px;font-weight:600;max-width:60ch;margin:0 0 30px}
+.lede strong{color:#fff}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:14px 26px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:transform .18s ease,background .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-primary{background:linear-gradient(135deg,#ffb62e,#f08c00);color:#2a1800}
+.btn-white{background:#fff;color:#0a1e2e}
+.btn-ghost{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.email-line{margin:18px 0 0;font-size:15.5px;font-weight:600;color:#aec6d6}
+.email-line a{color:#ffc65c;font-weight:800;text-decoration:underline;text-underline-offset:4px;word-break:break-all}
+.meta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.meta-chip{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.05);border-radius:999px;padding:8px 15px;font-size:14px;font-weight:800;color:#dcebf4}
+
+/* Stats */
+.stats{position:relative;z-index:2;margin-top:-58px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(3,1fr);overflow:hidden}
+.stat{padding:26px 20px;text-align:center}
+.stat + .stat{border-left:1px solid var(--line)}
+.stat b{display:block;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(30px,4.5vw,44px);letter-spacing:-.02em;line-height:1}
+.stat b em{font-style:normal;color:var(--amber-deep)}
+.stat span{display:block;margin-top:8px;color:var(--muted);font-size:14.5px;font-weight:800}
+
+/* Sections */
+section{padding:64px 0 4px}
+h2{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(30px,5vw,46px);letter-spacing:-.02em;margin:0;line-height:1.08}
+.sec-kn{font-family:"Noto Sans Kannada",sans-serif;color:var(--amber-deep);font-weight:800;font-size:18px;margin-left:12px;white-space:nowrap}
+.sec-sub{color:var(--muted);font-weight:600;max-width:62ch;margin:12px 0 28px;font-size:17px}
+
+.do-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.do{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px 19px}
+.do h3{margin:0 0 8px;font-size:20px;font-family:Archivo,sans-serif;font-weight:900}
+.do p{margin:0;color:var(--muted);font-size:14.5px;font-weight:600}
+.do.ads{background:linear-gradient(150deg,#ffb62e,#f08c00);border-color:transparent;color:#2a1800}
+.do.ads p{color:#5c3a00}
+
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.work{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.work-top{padding:26px 26px 22px;color:#fff;position:relative;overflow:hidden}
+.work-top:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:-90px;top:-110px;background:rgba(255,255,255,.15)}
+.work-top .kn-big{font-family:"Noto Sans Kannada",sans-serif;font-weight:800;font-size:32px;line-height:1.3;position:relative;z-index:1}
+.work-top .tag{position:relative;z-index:1;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.9;margin-top:6px}
+.wt1{background:linear-gradient(135deg,#0d4257,#0d6e6a)}
+.wt2{background:linear-gradient(135deg,#8a4b00,#f08c00)}
+.wt3{background:linear-gradient(135deg,#7c2410,#e64a24)}
+.wt4{background:linear-gradient(135deg,#12283f,#2b5d8a)}
+.work-body{padding:24px 26px 26px}
+.work h3{font-family:Archivo,sans-serif;font-weight:900;font-size:23px;line-height:1.25;margin:0 0 10px}
+.work p{color:var(--muted);font-weight:600;margin:0;font-size:15.5px}
+
+.hooks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.hook{border-radius:var(--radius);padding:28px;color:#fff}
+.hc1{background:linear-gradient(155deg,#0d2c40,#0d4257)}
+.hc2{background:linear-gradient(155deg,#0a4f4b,#0d6e6a)}
+.hc3{background:linear-gradient(155deg,#8a2c12,#d6451f)}
+.hook .kn-line{font-family:"Noto Sans Kannada",sans-serif;font-weight:800;font-size:23px;line-height:1.5;margin:0 0 14px}
+.hook p{font-size:15px;font-weight:600;color:rgba(255,255,255,.92);margin:0}
+.hook p b{color:#ffc65c}
+
+.exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.panel .when{color:var(--amber-deep);font-weight:900;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px}
+.panel h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:0 0 10px;line-height:1.25}
+.panel p{color:var(--muted);font-weight:600;font-size:15.5px;margin:0}
+.panel p strong{color:var(--ink)}
+.skills{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.skill{font-size:14px;font-weight:800;padding:9px 15px;border-radius:999px;background:var(--surface2)}
+.kv{display:grid;margin-top:18px}
+.kv div{display:flex;justify-content:space-between;gap:18px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv div:last-child{border-bottom:none}
+.kv dt{color:var(--muted);font-weight:700}
+.kv dd{margin:0;font-weight:800;text-align:right}
+
+.contact{margin:72px 0 50px;border-radius:30px;padding:48px;color:#f6fafc;position:relative;overflow:hidden;background:radial-gradient(560px 360px at 92% 0%,rgba(242,168,29,.38),transparent 62%),linear-gradient(145deg,#0a1e2e,#0a3a3f)}
+.contact h2{color:#fff;max-width:18ch}
+.contact>p{color:#c3d6e2;font-weight:600;max-width:56ch;margin:14px 0 8px;font-size:17px;position:relative}
+.big-email{display:inline-block;position:relative;margin:16px 0 26px;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(19px,4.4vw,34px);color:#ffc65c;text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:3px;word-break:break-all}
+.big-email:hover{color:#ffd98a}
+.copy-note{font-size:14.5px;color:#9fe8b4;font-weight:800;margin-top:16px;min-height:22px;position:relative}
+footer{padding:0 0 44px;color:var(--muted);font-weight:600;font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sticky-bar{display:none}
+
+@media (max-width:960px){
+  .do-grid{grid-template-columns:repeat(2,1fr)}
+  .hooks{grid-template-columns:1fr}
+  .exp-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hero-inner{padding-top:48px;padding-bottom:96px}
+  .work-grid{grid-template-columns:1fr}
+  .do-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .stat + .stat{border-left:none;border-top:1px solid var(--line)}
+  section{padding-top:50px}
+  .contact{padding:36px 24px}
+  .sec-kn{display:block;margin:6px 0 0}
+  .kv div{flex-direction:column;gap:2px}
+  .kv dd{text-align:left}
+  .cta-row .btn{flex:1 1 auto}
+  body{padding-bottom:calc(76px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .sticky-bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));background:var(--surface);border-top:1px solid var(--line)}
+  .sticky-bar a{display:inline-flex;align-items:center;justify-content:center;min-height:50px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none}
+  .sb-call{background:linear-gradient(135deg,#ffb62e,#f08c00);color:#2a1800}
+  .sb-wa{background:#1faa55;color:#fff}
+  .sb-mail{background:var(--ink);color:var(--bg)}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow"><i></i> Open to Kannada content roles</span>
+    <h1>Akshay<br>Kumar D<span class="amber">.</span></h1>
+    <p class="role">Social Media Manager &amp; Content Creator<br><span class="kn">ಕನ್ನಡ ಜಾಹೀರಾತು ಕಂಟೆಂಟ್ ಸ್ಪೆಷಲಿಸ್ಟ್</span></p>
+    <p class="lede">I write <strong>Kannada scripts, hooks and ad concepts</strong> that people actually watch. I worked as a <strong>freelancer and delivered scripts for 10+ clients</strong>. Now I create content and run ads for <strong>The Innovative Interiors</strong>.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+918867572282">Call 88675 72282</a>
+      <a class="btn btn-white" href="mailto:akshaykumard66@gmail.com?subject=Job%20opportunity%20for%20Akshay%20Kumar%20D&amp;body=Hi%20Akshay%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20a%20role.%0A%0A">Email me</a>
+      <a class="btn btn-ghost" href="#work">See my work ↓</a>
+    </div>
+    <p class="email-line">Tap “Email me” and your mail app opens — or write to <a href="mailto:akshaykumard66@gmail.com?subject=Job%20opportunity%20for%20Akshay%20Kumar%20D">akshaykumard66@gmail.com</a></p>
+    <div class="meta-row">
+      <span class="meta-chip">Hoskote, Bengaluru Rural</span>
+      <span class="meta-chip">BE — Information Science &amp; Engineering</span>
+      <span class="meta-chip kn">ಕನ್ನಡ · English</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats reveal" aria-label="Highlights">
+    <div class="stat"><b>10<em>+</em></b><span>Freelance clients — scripts delivered</span></div>
+    <div class="stat"><b>3</b><span>Platforms — Instagram · Facebook · YouTube</span></div>
+    <div class="stat"><b class="kn">ಕನ್ನಡ</b><span>Native — speak, read &amp; write</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section aria-labelledby="do-h">
+    <h2 id="do-h" class="reveal">What I do<span class="sec-kn">ಸ್ಕ್ರಿಪ್ಟ್‌ನಿಂದ ಜಾಹೀರಾತಿನವರೆಗೆ</span></h2>
+    <p class="sec-sub reveal">Everything in one place — script to ad. No delays, no hand-offs.</p>
+    <div class="do-grid">
+      <article class="do reveal"><h3>Script</h3><p>Kannada ad scripts, hooks and dialogue in natural spoken Kannada.</p></article>
+      <article class="do reveal"><h3>Shoot</h3><p>Interiors, walkthroughs and people-led scenes, shot on location.</p></article>
+      <article class="do reveal"><h3>Edit</h3><p>Reels, walkthrough videos and thumbnails that hold attention.</p></article>
+      <article class="do reveal"><h3>Post</h3><p>Instagram, Facebook and YouTube managed end-to-end.</p></article>
+      <article class="do ads reveal"><h3>Run Ads</h3><p>Meta ads with strong hooks, tested on real audience response.</p></article>
+    </div>
+  </section>
+
+  <section id="work" aria-labelledby="work-h">
+    <h2 id="work-h" class="reveal">My work<span class="sec-kn">ನನ್ನ ಕೆಲಸ</span></h2>
+    <p class="sec-sub reveal">Simple, strong Kannada content — made to stop the scroll.</p>
+    <div class="work-grid">
+      <article class="work reveal">
+        <div class="work-top wt1"><div class="kn-big">ಫ್ರೀಲ್ಯಾನ್ಸ್ ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳು</div><div class="tag">Freelance · Scripts</div></div>
+        <div class="work-body">
+          <h3>Freelance scripts for 10+ clients</h3>
+          <p>Worked as a freelancer and delivered scripts for 10+ clients — ad scripts, reel scripts and hooks, written in simple spoken Kannada.</p>
+        </div>
+      </article>
+      <article class="work reveal">
+        <div class="work-top wt2"><div class="kn-big">ಟಿವಿ ಸ್ಟೈಲ್ ಜಾಹೀರಾತು</div><div class="tag">Ad Film · Kannada</div></div>
+        <div class="work-body">
+          <h3>TV-style Kannada ad — The Innovative Interiors</h3>
+          <p>A full Kannada advertisement with story, dialogue and music — also made in versions for Reels, Shorts and ads, with custom thumbnails.</p>
+        </div>
+      </article>
+      <article class="work reveal">
+        <div class="work-top wt3"><div class="kn-big">ಗೃಹಪ್ರವೇಶ</div><div class="tag">Script · Ad Concept</div></div>
+        <div class="work-body">
+          <h3>“Gruhapravesha” ad script</h3>
+          <p>An original Kannada script around a housewarming moment, with a carpenter character — “Raju mestri” — that everyone connects with.</p>
+        </div>
+      </article>
+      <article class="work reveal">
+        <div class="work-top wt4"><div class="kn-big">ಯಾರು ಮಾಡಿದ್ದು ಇದು?</div><div class="tag">Concept · Social &amp; Ads</div></div>
+        <div class="work-body">
+          <h3>“Who made these interiors?”</h3>
+          <p>Visitors come to the door, look inside, and all ask the same question. A simple repeat hook that lands on the brand. I also post daily content and run ads across Instagram, Facebook and YouTube.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="hooks-h">
+    <h2 id="hooks-h" class="reveal">Sample hooks<span class="sec-kn">ಹುಕ್ ಬರೆಯುವ ಶೈಲಿ</span></h2>
+    <p class="sec-sub reveal">How I write first lines — simple Kannada, strong curiosity.</p>
+    <div class="hooks">
+      <article class="hook hc1 reveal"><p class="kn-line">“ನಿಮ್ಮ ರಾಶಿ ಹೇಳೋ ಸತ್ಯ ಕೇಳಿದ್ರೆ ಶಾಕ್ ಆಗ್ತೀರಾ!”</p><p><b>Why it works:</b> personal and curious — viewers stay to hear the answer.</p></article>
+      <article class="hook hc2 reveal"><p class="kn-line">“ಕೆಲಸ ಸಿಗ್ತಿಲ್ಲ ಅಂತ ಟೆನ್ಶನ್‌ನಾ? ಮೊದಲು ಇದನ್ನ ಕೇಳಿ…”</p><p><b>Why it works:</b> speaks the viewer’s real problem, in their own words.</p></article>
+      <article class="hook hc3 reveal"><p class="kn-line">“ಮನೆಗೆ ಬಂದವರೆಲ್ಲ ಕೇಳಿದ್ದು ಒಂದೇ ಪ್ರಶ್ನೆ — ಯಾರು ಮಾಡಿದ್ದು ಇದು?”</p><p><b>Why it works:</b> a small story where the brand is the answer.</p></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="exp-h">
+    <h2 id="exp-h" class="reveal">Experience<span class="sec-kn">ಅನುಭವ</span></h2>
+    <p class="sec-sub reveal">Freelance scripts first. Now full-time content and ads.</p>
+    <div class="exp-grid">
+      <article class="panel reveal">
+        <div class="when">Current Role</div>
+        <h3>Social Media Manager &amp; Content Creator</h3>
+        <p><strong>The Innovative Interiors</strong>, Bengaluru. I shoot interiors, edit reels and walkthroughs, post on Instagram, Facebook and YouTube, write Kannada ad scripts and run Meta ads.</p>
+        <div class="skills" aria-label="Skills and tools">
+          <span class="skill">Kannada scriptwriting</span><span class="skill">Ad hooks</span><span class="skill">Shooting</span><span class="skill">Editing</span><span class="skill">CapCut</span><span class="skill">Premiere Pro</span><span class="skill">Canva</span><span class="skill">Meta Ads</span><span class="skill">Reels &amp; Shorts</span><span class="skill">Thumbnails</span>
+        </div>
+      </article>
+      <article class="panel reveal">
+        <div class="when">Freelance</div>
+        <h3>Script Writer — 10+ Clients</h3>
+        <p>Worked as a <strong>freelancer</strong> and delivered <strong>scripts for 10+ clients</strong> — ad scripts, reel scripts and hooks in simple, spoken Kannada.</p>
+        <dl class="kv">
+          <div><dt>Education</dt><dd>BE — Information Science &amp; Engineering</dd></div>
+          <div><dt>Location</dt><dd>Hoskote, Bengaluru Rural</dd></div>
+          <div><dt>Languages</dt><dd>Kannada (native) · English</dd></div>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <div class="contact reveal" id="contact">
+    <h2>Let’s make Kannada content that works.</h2>
+    <p>Call, WhatsApp or email me. I’ll happily write a sample hook set for your product.</p>
+    <a class="big-email" href="mailto:akshaykumard66@gmail.com?subject=Job%20opportunity%20for%20Akshay%20Kumar%20D&amp;body=Hi%20Akshay%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20a%20role.%0A%0A">akshaykumard66@gmail.com</a>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="tel:+918867572282">Call 88675 72282</a>
+      <a class="btn btn-white" href="https://wa.me/918867572282" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-ghost" href="mailto:akshaykumard66@gmail.com?subject=Job%20opportunity%20for%20Akshay%20Kumar%20D&amp;body=Hi%20Akshay%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20a%20role.%0A%0A">Open email app</a>
+      <a class="btn btn-ghost" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaykumard66@gmail.com&amp;su=Job%20opportunity%20for%20Akshay%20Kumar%20D" target="_blank" rel="noopener">Open in Gmail</a>
+      <button class="btn btn-ghost" id="copyEmail" type="button">Copy email</button>
+    </div>
+    <p class="copy-note" id="copyNote" aria-live="polite"></p>
+  </div>
+
+  <footer>
+    <span>Akshay Kumar D · Hoskote, Bengaluru Rural · <a href="mailto:akshaykumard66@gmail.com">akshaykumard66@gmail.com</a></span>
+    <span class="kn">ಧನ್ಯವಾದಗಳು 🙏</span>
+  </footer>
+</main>
+
+<nav class="sticky-bar" aria-label="Quick contact">
+  <a class="sb-call" href="tel:+918867572282">Call</a>
+  <a class="sb-wa" href="https://wa.me/918867572282" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="sb-mail" href="mailto:akshaykumard66@gmail.com?subject=Job%20opportunity%20for%20Akshay%20Kumar%20D">Email</a>
+</nav>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+      });
+    },{threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+  }else{
+    els.forEach(function(el){el.classList.add('in');});
+  }
+  var btn=document.getElementById('copyEmail');
+  var note=document.getElementById('copyNote');
+  btn.addEventListener('click',function(){
+    var email='akshaykumard66@gmail.com';
+    function done(){note.textContent='✓ Email copied: '+email;}
+    function fail(){note.textContent='Email: '+email;}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(done,fail);
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=email;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){fail();}
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
